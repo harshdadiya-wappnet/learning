@@ -1,0 +1,15 @@
+alembic
+ag2[twilio]
+google-adk
+fastapi
+uvicorn
+python-dotenv
+claude-agent-sdk
+verbalized-sampling
+psycopg[binary]
+SQLAlchemy
+pytest
+pytest-asyncio
+aiosqlite
+pymysql
+aiomysql
